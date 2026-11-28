@@ -308,3 +308,8 @@ figcaption span { display: block; color: var(--ink-2); font-size: 1rem; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+
+/* FAQ page: the jump list at the top */
+.toc { list-style: none; padding: 0 !important; display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; margin: 0 0 1rem; }
+.toc li { margin: 0; }
+.toc a { font-family: var(--cond); font-weight: 700; font-size: 1.1rem; }

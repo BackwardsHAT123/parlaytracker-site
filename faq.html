@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ: Parlay Tracker</title>
+<meta name="description" content="How Parlay Tracker scans slips, follows legs live, grades bets, and what each Analysis card and setting does.">
+<link rel="canonical" href="https://parlaytracker.app/faq.html">
+<meta name="theme-color" content="#1f4d38">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/icon-256.png" alt="" width="34" height="34">Parlay Tracker</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="faq.html" aria-current="page">FAQ</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="page">
+  <div class="wrap">
+    <h1>FAQ</h1>
+    <p class="lede">The longer answers. Parlay Tracker is a notebook for bets you place at a sportsbook: it never places, takes or pays out a bet.</p>
+
+    <ul class="toc">
+      <li><a href="#adding">Adding tickets</a></li>
+      <li><a href="#live">Following a ticket live</a></li>
+      <li><a href="#grading">Grading</a></li>
+      <li><a href="#tickets">Organizing your tickets</a></li>
+      <li><a href="#analysis">Analysis</a></li>
+      <li><a href="#settings">Display, widgets and shortcuts</a></li>
+      <li><a href="#data">Data and privacy</a></li>
+    </ul>
+
+    <h2 id="adding">Adding tickets</h2>
+    <dl class="faq">
+      <dt>How does scanning a slip work?</dt>
+      <dd>Take a photo of a printed slip, or pick a screenshot from your sportsbook's app. Parlay Tracker reads each line and matches what it can to real games and odds. On the review screen you can point any line at the right game before you add it. If the scan misread something (a "*" for a "+", "Hali" for "Half"), tap Fix Text, correct it, and tap Re-read.</dd>
+
+      <dt>Which slips can it read?</dt>
+      <dd>Sports Bet Montana printed tickets and bet-builder pages, Caesars slips and receipts, bet365 My Bets screenshots and Beaver slips. Others often work too; if one doesn't, <a href="support.html">send it in</a>.</dd>
+
+      <dt>What's a draft?</dt>
+      <dd>A screenshot of a bet-builder page is saved as a DRAFT, because it isn't a placed bet yet. When you scan the printed ticket, it confirms the draft rather than adding a second copy.</dd>
+
+      <dt>Can I enter a bet without a slip?</dt>
+      <dd>Yes. On the New tab, tap the odds chips for each bet: moneyline, spread or total (tap again to remove one). To tease a spread or total, tap Teased? under that column, pick your side and set the new line; the price adjusts to match. Each game's Props column opens Manual Entry with the team already filled in.</dd>
+
+      <dt>What is Manual Entry for?</dt>
+      <dd>Anything without a chip: player props, head-to-heads, futures, or a line with no posted odds. It has fields for Team, Player, Prop, Line and Odds, and tells you as you type whether it has found a real game to grade against. For a prop, put the stat and number in Prop ("2+ Rush TD", "1+ HR"). F1 and golf have no team, just the driver or golfer and the pick ("Top 5", "Missed Cut").</dd>
+
+      <dt>What is Parlay Builder?</dt>
+      <dd>It suggests ready-made parlays from a slate's real odds. Pick a league (NFL or college football), a week or date, a minimum price and a number of legs, and tap Use this parlay to drop one into the slip. Mark it Demo? before saving to try the app out with it: a demo ticket settles like any other but stays out of your real totals.</dd>
+
+      <dt>Why won't it let me save?</dt>
+      <dd>Every leg needs a price (like +120 or -110; nothing between -100 and +100) and the stake has to be more than $0. Your last stake carries over to the next ticket.</dd>
+
+      <dt>Does it handle round robins?</dt>
+      <dd>Yes. A slip printed as a round robin ("Doubles", "System 4 (15)") imports as one ticket. You can also set Ticket Type → Round robin by hand from three legs up.</dd>
+
+      <dt>What about bundled specials?</dt>
+      <dd>A bet that joins several conditions with "&amp;" at one price imports as its own ticket, priced as a whole rather than leg by leg.</dd>
+
+      <dt>The scan suggested a different player name.</dt>
+      <dd>When a player's name looks like a misreading of someone on the game's rosters ("AJ Barer" for "AJ Barner"), the row asks Did you mean…, and Use fixes the spelling. Nothing changes unless you tap it.</dd>
+
+      <dt>Can I scan straight from Photos?</dt>
+      <dd>Yes, with a shortcut. In the Shortcuts app, make one that receives Images from the Share Sheet and runs Parlay Tracker's Scan a Bet Slip action. Then share a screenshot or photo into it.</dd>
+    </dl>
+
+    <h2 id="live">Following a ticket live</h2>
+    <dl class="faq">
+      <dt>Where does the win probability come from?</dt>
+      <dd>From the score, the clock and the line, for moneylines, spreads and Over/Unders (ESPN's own number for moneylines when it has one). Tap a leg's percentage to see how it moved over the game. A half bet gets a percentage only for totals and team totals once that half starts; quarter bets get none.</dd>
+
+      <dt>What is the scoring pace?</dt>
+      <dd>On a leg's probability sheet, the combined score's live rate and where it's heading. It's faded and marked early until enough of the game has been played. On an Over/Under bet, Cover Probability replaces Win Probability: the chance the total ends Over (or Under, for an Under bet).</dd>
+
+      <dt>Can it tell me when a game's pace crosses a number?</dt>
+      <dd>Yes. Tap the bell on the probability sheet and set one or more totals to watch. Each alerts on its own when the projection crosses it, so you can ladder through a game that's running away from its line. An Over watch fires as soon as the score alone clears it. Tickets menu → Active watches lists them all.</dd>
+
+      <dt>What's on the Live tab?</dt>
+      <dd>Every ticket with a game under way, refreshed about every 30 seconds (Command Center on iPad). A ticket that's decided before its games end moves to a Settled section at the bottom and stays until its games finish. Keep screen on during live games (Display &amp; Alerts…, off by default) stops the screen locking while you have a bet in play.</dd>
+
+      <dt>How do I get a ticket on my Lock Screen?</dt>
+      <dd>From the ticket's ••• menu, tap Start Tracking. One also starts by itself shortly before a game goes live. It updates while the app is open; reopen the app to bring it up to date.</dd>
+
+      <dt>What does the Apple Watch show?</dt>
+      <dd>Up to 8 open tickets, live ones first, as fresh as the app's last score check.</dd>
+
+      <dt>How is a round robin tracked?</dt>
+      <dd>The stake is split evenly across its bets and each settles on its own, so one missed leg only kills the bets that contain it. The ticket counts as Won only if it returns more than the stake, and its percentage is the chance of that. The detail also shows the chance that some bet cashes, which can be much higher.</dd>
+
+      <dt>What is the "Still in play" card?</dt>
+      <dd>In Analysis, the chance that all your open legs hit and the expected profit on them, worked out from the odds you got. It doesn't move with the score, but updates as each leg settles. It includes a hedge calculator for a ticket's last leg.</dd>
+    </dl>
+
+    <h2 id="grading">Grading</h2>
+    <dl class="faq">
+      <dt>When does a leg settle?</dt>
+      <dd>As soon as it's decided. Moneylines and spreads wait for the final (a half bet, for the end of that half). An Over/Under or team total settles the moment it's clinched. Player props, pitcher outs and strikeouts, and game specials wait a minute after the box score first shows hit or miss, in case ESPN corrects a stat; a final box score settles at once.</dd>
+
+      <dt>Why did a soccer total take a moment to settle?</dt>
+      <dd>A goal can be ruled out by VAR, so a soccer total that's already cleared settles once the score has stood for about 20 seconds.</dd>
+
+      <dt>What happens on a push?</dt>
+      <dd>A leg landing exactly on the number is a push: it drops out and the parlay pays at the remaining legs' price. A bundled special or a same-game-parlay leg is the exception; that one is left for you to settle.</dd>
+
+      <dt>A leg isn't grading. How do I settle it?</dt>
+      <dd>A leg that matches no game, or a market the app doesn't score, needs settling by hand. Turn on Grading buttons (the View menu on iPhone, the Tickets menu on iPad) for Hit, Miss and Push on every leg; they also override anything automatic grading got wrong. After tapping Grade, Show Ungradeable filters Tickets down to the ones that need you.</dd>
+
+      <dt>Can I change a leg after saving it?</dt>
+      <dd>Yes. Tap the leg on Tickets to change its line, odds or expected closing date, or to attach the real game it should grade against. Changing the line, odds, tease or game puts that leg back to pending and re-grades it right away if the game's already final.</dd>
+
+      <dt>What sports and events are graded?</dt>
+      <dd>Team sports from ESPN's scores, F1 against the Grand Prix result (not qualifying or the Sprint) and golf from the leaderboard. A missed-cut pick, or a head-to-head where either golfer misses the cut, can settle before the tournament ends; other golf picks wait for the finish.</dd>
+
+      <dt>When do I get an alert?</dt>
+      <dd>When a refresh settles a ticket, with Auto-grade on. A ticket that busted by one slim leg says how close it was ("missed by 1.5"). There are no alerts for demo tickets or legs you graded by hand. The switches are under Display &amp; Alerts…. Cashed tickets throw confetti once and busted ones tear; both can be switched off there.</dd>
+    </dl>
+
+    <h2 id="tickets">Organizing your tickets</h2>
+    <dl class="faq">
+      <dt>How do I filter the Tickets list?</dt>
+      <dd>The bar at the top filters by status (In Play, Future, Cashed, Busted; tap the chosen one again to see everything), and the calendar button picks a single day. The row under it groups by sport or sportsbook. A ticket with games on several days goes back to Future between them.</dd>
+
+      <dt>Can I hide demo tickets?</dt>
+      <dd>Yes: Show demo tickets under Display &amp; Alerts… hides them everywhere without deleting them.</dd>
+
+      <dt>It flagged a duplicate.</dt>
+      <dd>Two tickets that look like the same bet saved twice are marked, so an accidental double scan is easy to find and delete.</dd>
+
+      <dt>Can I record which sportsbook I used?</dt>
+      <dd>A scan fills it in. Otherwise pick it on the slip, or from the ticket's ••• menu under Tags, note &amp; book. A Beaver parlay keeps the slip's own price rather than the legs' odds multiplied.</dd>
+
+      <dt>How do tags and notes work?</dt>
+      <dd>From the ••• menu, Tags, note &amp; book lets you label a bet ("model A", "gut feel") and say why you made it. Analysis shows results by tag.</dd>
+
+      <dt>I'm splitting a bet with a friend.</dt>
+      <dd>Enter the full stake from the slip, then use Split with others… in the ticket's ••• menu and enter your share (50% for halves). The ticket then counts only your share, everywhere. Add your partner's name to see their results in Analysis' Split with Partners card.</dd>
+
+      <dt>Does it handle parlay boosts?</dt>
+      <dd>A scanned bet365 slip with a "+N% parlay boost" keeps the boost, so the payout matches what the book pays. The boost is a percentage of the profit, not the stake.</dd>
+
+      <dt>How do I share a ticket?</dt>
+      <dd>Share ticket… in the ••• menu makes a picture of the card; a cashed or busted ticket can also go as a GIF with its confetti or tear. Hide stake and payout leaves the money off. In Messages, tap + by the message box and choose Parlay Tracker to send one directly.</dd>
+
+      <dt>How do I back up or move my tickets?</dt>
+      <dd>Export… in the Tickets menu (View on iPhone) writes a Backup file you can bring back in with Import tickets, or a Spreadsheet (CSV) for R, Python or Excel, one row per ticket. The spreadsheet can't be imported back. iCloud sync also keeps a copy in your own iCloud.</dd>
+    </dl>
+
+    <h2 id="analysis">Analysis</h2>
+    <dl class="faq">
+      <dt>What is "Actual vs expected"?</dt>
+      <dd>Your running profit plotted against what the prices you took predict, with a shaded band for what luck alone explains. A line well outside the band is more than luck.</dd>
+
+      <dt>What does "Hit rate vs prices" show?</dt>
+      <dd>Your actual hit rate by league or bet type, against what your odds predicted. A ▲ or ▼ means the gap is bigger than luck usually explains; small groups are too small to judge.</dd>
+
+      <dt>What is "Beat the Close"?</dt>
+      <dd>Whether the prices you took were better than where the line closed, the best long-run sign of good bets.</dd>
+
+      <dt>How does the bankroll card work?</dt>
+      <dd>Type a starting bankroll to see a running balance, how much is tied up in open tickets and what's free. It stays on that device and covers all your tickets, whatever period is selected.</dd>
+
+      <dt>Can I see amounts in units?</dt>
+      <dd>Set a unit size (say $10) and choose Show amounts in → Units for +3.25u instead of +$32.50. It changes the display only; tickets and exports stay in dollars.</dd>
+
+      <dt>How do spending limits work?</dt>
+      <dd>Set a weekly limit, a monthly limit or both. The slip shows how much a new ticket leaves. Count winnings lets money won this week or month pay for later bets first. It's a reminder only and never stops a save.</dd>
+
+      <dt>What do "fair" and "de-vigged" mean?</dt>
+      <dd>See Betting Definitions in the app's About tab, which explains the odds terms with worked examples.</dd>
+    </dl>
+
+    <h2 id="settings">Display, widgets and shortcuts</h2>
+    <dl class="faq">
+      <dt>Can I see decimal odds?</dt>
+      <dd>Display &amp; Alerts… → Odds format switches between American (+150) and decimal (2.50). Typing 1.95 saves the equivalent American price; tickets, grading and exports stay American.</dd>
+
+      <dt>Can I use my own sportsbook's prices?</dt>
+      <dd>With a free API key from The Odds API saved, the Game Browser's books menu fills the chips with that book's prices instead of ESPN's, and Parlay Builder uses the same choice. Each league's board uses 3 of your monthly credits and is kept for 2 hours.</dd>
+
+      <dt>What widgets are there?</dt>
+      <dd>Tickets (in play, coming up or settled, or a list of legs), Pinned ticket for one ticket you choose, and Results for this week, this month or last week. The Lock Screen has a Tickets widget too. Widgets refresh when the app is open or its data changes, so one can lag a ticket that settles while the app is closed.</dd>
+
+      <dt>What is the Sunday weekly summary?</dt>
+      <dd>One notification on Sunday at 6 pm with the past week's cashed, busted and refunded tickets, your net and what's still open. Turn it on under Display &amp; Alerts….</dd>
+
+      <dt>What can I ask Siri?</dt>
+      <dd>"Check my tickets in Parlay Tracker" reads your open tickets. "What are the legs on my next parlay in Parlay Tracker" reads your next ticket's legs. "Show my upcoming bets in Parlay Tracker" opens your Future tickets.</dd>
+    </dl>
+
+    <h2 id="data">Data and privacy</h2>
+    <dl class="faq">
+      <dt>Where are my tickets stored?</dt>
+      <dd>On your devices, and synced through your own iCloud account to your other devices signed into it. There's no sign-up and no tracking.</dd>
+
+      <dt>Where do scores and odds come from?</dt>
+      <dd>ESPN's public feeds: schedules, odds, scores, race results and golf leaderboards. The optional Odds API features are the only exception, and only with your own key.</dd>
+
+      <dt>Does anything else leave my device?</dt>
+      <dd>No. There's no server of the app's own; the <a href="privacy.html">privacy policy</a> has the details.</dd>
+    </dl>
+
+    <p>Didn't find it? <a href="support.html">Get in touch</a>.</p>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="./">Home</a>
+      <a href="faq.html">FAQ</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy policy</a>
+      <span>© 2026 Parlay Tracker</span>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
