@@ -14,22 +14,27 @@
     const y = 1 - ((((1.061405429 * t - 1.453152027) * t + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-(x * x) / 2);
     return x >= 0 ? (1 + y) / 2 : (1 - y) / 2;
   }
-  // The app's colour bands, off the rounded whole percent (ProbabilityPalette).
+  // The app's colour bands, off the rounded whole percent (ProbabilityBand.swift):
+  // mirror images around a grey coin-flip band.
   function band(p) {
     const pct = Math.round(p * 100);
     if (pct <= 10) return "red";
     if (pct <= 30) return "orange";
-    if (pct <= 49) return "orange-soft";
-    if (pct <= 69) return "blue";
-    return "green";
+    if (pct <= 44) return "amber";
+    if (pct <= 55) return "grey";
+    if (pct <= 69) return "green-soft";
+    if (pct <= 89) return "green";
+    return "green-deep";
   }
-  // The app's trend wording (TrendEstimator.label).
+  // The app's trend wording (TrendEstimator.label), on the same edges as band().
   function trend(p) {
-    if (p >= 0.88) return "All but safe";
-    if (p >= 0.7) return "Looking good";
-    if (p >= 0.5) return "Just ahead";
-    if (p >= 0.3) return "Just behind";
-    if (p >= 0.12) return "In trouble";
+    const pct = Math.round(p * 100);
+    if (pct >= 90) return "All but safe";
+    if (pct >= 70) return "Looking good";
+    if (pct >= 56) return "Just ahead";
+    if (pct >= 45) return "Toss-up";
+    if (pct >= 31) return "Just behind";
+    if (pct >= 11) return "In trouble";
     return "All but gone";
   }
   const money = (n) => "$" + n.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
