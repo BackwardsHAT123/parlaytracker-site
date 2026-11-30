@@ -1,0 +1,37 @@
+# Snark mode lines for ParlayTracker (https://parlaytracker.app/snark.txt).
+#
+# Add a line under a heading and it joins the app's built-in lines the next
+# time the app is opened (allow up to about 40 minutes: the website caches
+# for ~10 and the app checks every 30). Snark mode must be on in Settings.
+#
+# - One message per line, under the heading for when it shows.
+# - Lines starting with # are notes and are skipped. Blank lines are fine.
+# - Keep each under about 60 characters so it fits on one line (over 90 is skipped).
+# - To retire a line built into the app, add it with a minus in front:
+#   -Bold strategy. Let's see if it pays off.
+# - Don't write lines that tell anyone to bet more or chase a loss.
+#
+# The built-in lines are in the app's ParlayTracker/SnarkLines.txt.
+# This file is edited here only; publishing the website never overwrites it.
+
+[All but gone]
+
+[In trouble]
+
+[Just behind]
+
+[Toss-up]
+
+[Just ahead]
+
+[Looking good]
+
+[All but safe]
+
+[Too early]
+
+[Won]
+
+[Busted]
+
+[Push]
