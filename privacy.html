@@ -27,13 +27,13 @@
 <main id="main" class="page">
   <div class="wrap">
     <h1>Privacy policy</h1>
-    <p class="updated">Last updated: November 29, 2026</p>
+    <p class="updated">Last updated: November 30, 2026</p>
 
     <p>Parlay Tracker is a personal notebook for tracking bets you place somewhere else. It does not accept wagers, process bets, or connect to any sportsbook account. Because it does so little with your data, this policy is short.</p>
 
     <h2>What stays on your device (and your own iCloud)</h2>
-    <p>Everything you enter into Parlay Tracker (tickets, legs, stakes, notes, tags) is stored on your device. If iCloud is turned on for the app, that data syncs through your own iCloud account (Apple's CloudKit) to your other devices signed in to the same Apple Account. We never see this data, have no server of our own that stores it, and cannot access it.</p>
-    <p>Game Boards (squares), including their photos, are stored the same way: on your device and, with iCloud on, in your own iCloud account. Widgets, the Apple Watch app and Live Activities get their information from the app on your own devices.</p>
+    <p>Everything you enter into Parlay Tracker (tickets, legs, stakes, notes, tags) is stored on your device. If iCloud is turned on for the app, that data syncs through your own iCloud account (Apple's CloudKit) to your other devices signed in to the same Apple Account. We never see this data and cannot access it. The one exception is the optional alerts described below, which are off unless you turn them on.</p>
+    <p>Game Boards (squares), including their photos, are stored the same way: on your device and, with iCloud on, in your own iCloud account. Widgets, the Apple Watch app and Live Activities get their information from the app on your own devices (and, if you turn on alerts when the app is closed, a Live Activity can also be updated by our alert server).</p>
 
     <h2>What we don't collect</h2>
     <ul>
@@ -41,8 +41,18 @@
       <li>No analytics or usage-tracking code</li>
       <li>No advertising networks or advertising identifiers</li>
       <li>No data sold, rented or shared with third parties</li>
-      <li>No server operated by us that stores your bet history</li>
+      <li>No server operated by us that stores your bet history (the optional alert server holds only your open tickets, and only while that setting is on)</li>
     </ul>
+
+    <h2 id="alerts">Alerts when the app is closed (optional)</h2>
+    <p>If you turn on <strong>Alerts when the app is closed</strong>, the app sends our alert server (api.parlaytracker.app, run on Cloudflare) what it needs to check your open bets against live scores and send you a notification through Apple's push service:</p>
+    <ul>
+      <li>your device's push token, a random identifier Apple issues for sending notifications to this app on this device;</li>
+      <li>for each open ticket, its legs' game, bet type, side, line and start time, how many legs it has and how many have hit, and which of these alerts you've turned on;</li>
+      <li>only for a ticket you're tracking as a Live Activity: what that card shows (stake, payout, combined odds and each leg's description) and the card's push token, because Apple replaces the whole card with each update.</li>
+    </ul>
+    <p>It doesn't receive your notes, tags, sportsbook, slip images, settled history or anything that names you. Each upload replaces the last, so a ticket that settles or that you delete drops off. The server keeps a short record of which legs it has already alerted you about, deleted after 30 days. Turning the setting off, or the subscription ending, deletes everything stored for your device, and a device that stops checking in is forgotten after 60 days. The server looks up scores from ESPN for the games involved; those requests carry no information about you.</p>
+    <p>On App Store installs this feature is a subscription bought through Apple. Apple handles the payment; we never see your name, Apple Account or payment details. The app checks whether the subscription is active with Apple on your device, and nothing about the purchase is sent to the alert server.</p>
 
     <h2>Scanning a slip</h2>
     <p>When you scan a slip, whether a photo you take, a picture you choose, or a screenshot you share to the app, the text is read on your device with Apple's Vision framework to fill in a ticket. The image and its text are processed entirely on your device and are never uploaded to us or anyone else. Scanning a squares board works the same way.</p>
