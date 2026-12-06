@@ -212,6 +212,7 @@ p { margin: 0 0 1rem; max-width: 36rem; }
 .shot { margin: 0; }
 .shot img { border-radius: 26px; background: #fff; box-shadow: 0 1px 0 var(--line), 0 20px 40px -24px rgba(0, 0, 0, 0.35); }
 .shot-tilt img { transform: rotate(-1.5deg); }
+.video-shot video { display: block; width: 100%; max-width: 19rem; height: auto; margin-inline: auto; border-radius: 34px; border: 9px solid #101418; background: #101418; box-shadow: 0 20px 40px -24px rgba(0, 0, 0, 0.45); }
 .shot figcaption, .strip figcaption, .ipad figcaption { margin-top: 0.9rem; }
 figcaption b { display: block; font-family: var(--cond); font-weight: 700; font-size: 1.3rem; line-height: 1.15; }
 figcaption span { display: block; color: var(--ink-2); font-size: 1rem; }
