@@ -51,22 +51,23 @@
   const note = document.getElementById("slip-note");
   const canvas = document.getElementById("fx");
   const ctx = canvas.getContext("2d");
-  const STAKE = 25;
+  const STAKE = 20;
 
   // Two kinds of leg: a stat against a line (bar fills toward the mark, settles
   // the moment it clears), and a side (moneyline/spread, settles at the final).
+  // The same Sunday ticket as the App Store screenshots (Marketing/seed, ticket 1).
   const LEGS = [
-    { pick: "Over 47.5", odds: -125, away: "KC", home: "BUF", kind: "over", line: 47.5, unit: "pts", league: "nfl",
-      start: 0, len: 8.6, curve: 1.25, finals: { cash: 54, bust: 54 } },
-    { pick: "Seattle Kraken ML", odds: -150, away: "SEA", home: "DET", kind: "side", need: 0, pickHome: false, league: "nhl",
-      start: 0.6, len: 7.2, sd: 1.6, finals: { cash: [4, 2], bust: [4, 2] }, chunk: 1 },
-    { pick: "Jalen Brunson Over 24.5 pts", odds: -130, away: "NYK", home: "BOS", kind: "over", line: 24.5, unit: "pts", league: "nba",
-      start: 1.2, len: 7.6, curve: 1.6, finals: { cash: 29, bust: 31 } },
-    { pick: "Tarik Skubal Over 6.5 K", odds: -140, away: "DET", home: "CLE", kind: "over", line: 6.5, unit: "K", league: "mlb",
-      start: 0.2, len: 6.4, curve: 1.1, finals: { cash: 8, bust: 9 } },
-    // The last game decides it. In the bust run the Lakers win by 4 and miss by half a point.
-    { pick: "Lakers -4.5", odds: -125, away: "LAL", home: "PHX", kind: "side", need: 4.5, pickHome: false, league: "nba",
-      start: 2.2, len: 8.2, sd: 12, finals: { cash: [114, 103], bust: [110, 106] }, chunk: 2.5, comeback: true },
+    { pick: "Broncos -6.5", odds: -110, away: "MIA", home: "DEN", kind: "side", need: 6.5, pickHome: true, league: "nfl",
+      start: 0, len: 7.8, sd: 10, finals: { cash: [28, 14], bust: [28, 14] }, chunk: 7 },
+    { pick: "Over 47.5", odds: -105, away: "PHI", home: "ARI", kind: "over", line: 47.5, unit: "pts", league: "nfl",
+      start: 0.2, len: 8.0, curve: 1.25, finals: { cash: 52, bust: 55 } },
+    { pick: "Bills ML", odds: -145, away: "BUF", home: "NE", kind: "side", need: 0, pickHome: false, league: "nfl",
+      start: 1.0, len: 7.6, sd: 10, finals: { cash: [21, 14], bust: [21, 14] }, chunk: 7 },
+    { pick: "Josh Allen Over 249.5 pass yds", odds: -115, away: "BUF", home: "NE", kind: "over", line: 249.5, unit: "yds", league: "nfl",
+      start: 1.0, len: 7.2, curve: 1.3, finals: { cash: 281, bust: 266 } },
+    // The last game decides it. In the bust run the Vikings win a field-goal game by 3 and miss by half a point.
+    { pick: "Vikings -3.5", odds: -118, away: "CAR", home: "MIN", kind: "side", need: 3.5, pickHome: true, league: "nfl",
+      start: 2.2, len: 8.2, sd: 9, finals: { cash: [27, 18], bust: [24, 21] }, chunk: 3, comeback: true },
   ];
 
   const decimal = LEGS.reduce((d, l) => d * toDecimal(l.odds), 1);
@@ -256,7 +257,7 @@
       footLabel.textContent = "Lost";
       chanceEl.textContent = money(STAKE);
       statusEl.textContent = "Busted";
-      note.textContent = "Lakers won by 4. Busted by half a point. The app tears up a losing ticket, once.";
+      note.textContent = "Vikings won by 3. Busted by half a point. The app tears up a losing ticket, once.";
       // The app's quarter-second beat before the paper starts to pull apart.
       setTimeout(() => {
         if (reduceMotion.matches) { slip.dataset.state = "lost-done"; done(); return; }
@@ -350,7 +351,7 @@
       ctx.fillText("5-leg parlay", W / 2, H * 0.3);
       ctx.fillStyle = "rgba(41,38,36,0.6)";
       ctx.font = "500 15px 'Barlow', sans-serif";
-      ctx.fillText("Lakers -4.5 missed by half a point", W / 2, H * 0.3 + 24);
+      ctx.fillText("Vikings -3.5 missed by half a point", W / 2, H * 0.3 + 24);
       ctx.save();
       ctx.translate(W / 2, H * 0.5);
       ctx.rotate((-6 * Math.PI) / 180);
